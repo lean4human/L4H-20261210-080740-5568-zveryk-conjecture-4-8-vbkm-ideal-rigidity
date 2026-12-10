@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-080740-5568-zveryk-conjecture-4-8-vbkm-ideal-rigidity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\mathcal F=(\\mathfrak h,\\mathfrak h^\\vee,I,J,\\alpha_i,h_i,\\gamma_j,c_j,b_j)$ be a symmetrizable enhanced generalized Cartan datum over $\\mathbb C$. For each $x=[s:t]\\in\\mathbb P^1(\\mathbb C)$, form the fibre datum $\\mathcal F_x$ as in §4.3. When $s\\ne 0$, its degree elements are $b_j(x)=b_j+\\frac{1}{2}(t/s)^2c_j$. When $s=0$, use the Borcherds–Kac–Moody fibre with ordinary simple roots $\\alpha_i$ and $n\\gamma_j$ and corresponding coroots $h_i$ and $nc_j$ for $n\\ge 1$.\n\nSuppose the fibre satisfies condition (4.3). For every $j\\in J$ and every $\\alpha\\in\\{\\alpha_i:i\\in I\\}\\cup\\{\\gamma_k:k\\in J,\\ k\\ne j\\}$, this requires $\\alpha(c_j)=0$ if and only if $\\alpha(b_j(x))=0$. The Borcherds–Kac–Moody fibre has an empty Virasoro index set, so the condition is vacuous there.\n\nConjecture 4.8 asks whether for every such datum and fibre, each nonzero Lie ideal of the associated algebra $\\mathfrak g(\\mathcal F_x)$ intersects the image of the Cartan space $\\mathfrak h$ nontrivially.",
+          "title": "Zveryk’s Conjecture 4.8 on ideal rigidity of Virasoro–Borcherds–Kac–Moody algebras",
+          "value": "The conjecture tests whether condition (4.3) extends the rigidity conclusion of Theorem 4.5 from fibres outside a countable exceptional set to every fibre that satisfies the condition."
+        },
+        "zh": {
+          "statement": "设 $\\mathcal F=(\\mathfrak h,\\mathfrak h^\\vee,I,J,\\alpha_i,h_i,\\gamma_j,c_j,b_j)$ 是复数域 $\\mathbb C$ 上可对称化的增强广义 Cartan 数据。对每个 $x=[s:t]\\in\\mathbb P^1(\\mathbb C)$，按第 4.3 节构造纤维数据 $\\mathcal F_x$。当 $s\\ne 0$ 时，次数元为 $b_j(x)=b_j+\\frac{1}{2}(t/s)^2c_j$。当 $s=0$ 时，取 Borcherds–Kac–Moody 纤维，其普通单根为 $\\alpha_i$ 和 $n\\gamma_j$，相应余根为 $h_i$ 和 $nc_j$，其中 $n\\ge 1$。\n\n假设纤维满足条件 (4.3)。即对每个 $j\\in J$ 及每个 $\\alpha\\in\\{\\alpha_i:i\\in I\\}\\cup\\{\\gamma_k:k\\in J,\\ k\\ne j\\}$，有 $\\alpha(c_j)=0$ 当且仅当 $\\alpha(b_j(x))=0$。Borcherds–Kac–Moody 纤维的 Virasoro 指标集为空，因而自动满足该条件。\n\n猜想 4.8 问，对每组这样的数据和纤维，相应代数 $\\mathfrak g(\\mathcal F_x)$ 的每个非零李理想与 Cartan 空间 $\\mathfrak h$ 的像之交是否都非零。",
+          "title": "Zveryk 关于 Virasoro–Borcherds–Kac–Moody 代数理想刚性的猜想 4.8",
+          "value": "该猜想考察条件 (4.3) 能否把定理 4.5 的理想刚性结论从可数例外集之外的纤维推广到每个满足该条件的纤维。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Vladyslav Zveryk"
+        ],
+        "locator": "arXiv:2609.15729v2, §4.3, printed p. 18, condition (4.3) and Conjecture 4.8.",
+        "path": "README.md",
+        "prior_credit": "Vladyslav Zveryk states Conjecture 4.8 in the fixed preprint. TrureTuring records a Lean refutation at revision 1161e97e2525bf5f234321685d4420c8c52f30a4. Its [1:0] fibre satisfies (4.3) and has a nonzero Lie ideal whose intersection with the Cartan image is zero.",
+        "revision": "8f75e125416ca1687815c0768aab6bcbe3e3348c",
+        "sha256": "3de53180a4ed117dffae2bd032f03a150d92abf1bb82b0278620694ade1b1e25"
+      },
+      "state": "preparing",
+      "target_digest": "0d3a3d10a7aa9f53ff58e55ac971c652d11e05bee7494b66e00ee7c78ae6beb5"
+    }
+  }
 }
