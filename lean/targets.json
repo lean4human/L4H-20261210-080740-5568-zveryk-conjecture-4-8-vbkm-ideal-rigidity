@@ -24,6 +24,30 @@
           "value": "该猜想考察条件 (4.3) 能否把定理 4.5 的理想刚性结论从可数例外集之外的纤维推广到每个满足该条件的纤维。"
         }
       },
+      "review": {
+        "boundary_cases": "The BKM fibre at s equal to zero uses an empty Virasoro index type. Its added ordinary modes are positive. The affine fibre at t equal to zero gives the initial degree elements.",
+        "correspondence": {
+          "conclusion": "Every Lie ideal disjoint from the image of the Cartan space is zero in the locally quotiented fibre algebra.",
+          "correspondence": "The target matches the ideal-rigidity assertion of Theorem 4.5 at every admissible point, reading the tilde in Conjecture 4.8 as described in the assumptions.",
+          "definitions": "Definitions 2.1, 3.1 and 4.1 specify the data, and §§3.2–3.3 specify the presentation and local quotient. The positive modes and off-diagonal integrality convention are stated in the manuscript.",
+          "hypotheses": "The starting datum is complex, enhanced and symmetrizable, and each affine fibre meets the two biconditionals in (4.3). The BKM branch has no Virasoro index.",
+          "reviewer": "site-review-KRSYNumRHIIQQOWWwaA3NXZpxXHcYnjTPgjvfhthVBg",
+          "scope": "The target formalizes ideal rigidity. The generic theorem and its separate dimension statement, the module analogue and the further quotient of Remark 3.8 retain their own coordinates.",
+          "source_statement": "Conjecture 4.8 follows (4.3) in §4.3, printed page 18 of arXiv:2609.15729v2. Its second sentence states the ideal-intersection assertion."
+        },
+        "dependencies": "The target imports Mathlib and specifies both Lie quotients explicitly. The disproof separately uses TrureTuring at the recorded full revision and is pending server elaboration and topic CI.",
+        "domains": "The base data range over abstract complex vector spaces in Type, with arbitrary ordinary and Virasoro index types there. Nonzero homogeneous pairs cover the complex projective line.",
+        "evidence": {
+          "audit_sha256": "60dded785499e79268a4b69908e8a64de743eec5d119f34c65937317533c9013",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a94572802dc173178c5b93c74f73093bcf5e02d35611af8a5045fa7bab2552e1"
+        },
+        "nonvacuity": "The fixed upstream Bool and Unit datum meets IsEnhanced and Symmetrizable, and the affine fibre [1:0] satisfies Condition43. Its nonzero ideal meets the Cartan image trivially.",
+        "preparer": "site-publication-8f75e125416ca1687815c0768aab6bcbe3e3348c",
+        "reviewer": "site-review-KRSYNumRHIIQQOWWwaA3NXZpxXHcYnjTPgjvfhthVBg",
+        "source_sha256": "3de53180a4ed117dffae2bd032f03a150d92abf1bb82b0278620694ade1b1e25",
+        "target_digest": "0d3a3d10a7aa9f53ff58e55ac971c652d11e05bee7494b66e00ee7c78ae6beb5"
+      },
       "source": {
         "authors": [
           "Vladyslav Zveryk"
@@ -34,7 +58,7 @@
         "revision": "8f75e125416ca1687815c0768aab6bcbe3e3348c",
         "sha256": "3de53180a4ed117dffae2bd032f03a150d92abf1bb82b0278620694ade1b1e25"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0d3a3d10a7aa9f53ff58e55ac971c652d11e05bee7494b66e00ee7c78ae6beb5"
     }
   }
